@@ -1,0 +1,40 @@
+/* Graceful Accessibility Checker: admin screens (scoped to .graceac-admin). Logical properties keep RTL correct. */
+.graceac-admin .graceac-card {
+	background: #fff; border: 1px solid #c3c4c7; padding: 4px 20px 16px; margin-block: 16px; max-inline-size: 960px;
+}
+.graceac-admin .graceac-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; max-inline-size: 1000px; }
+.graceac-admin .graceac-grid .graceac-card { margin-block: 0; }
+.graceac-admin .graceac-grid { margin-block: 16px; }
+.graceac-admin .graceac-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-block: 16px; }
+.graceac-admin .graceac-toolbar .graceac-scan-home { margin: 0; }
+.graceac-admin .graceac-score { margin: 8px 0; }
+.graceac-admin .graceac-score__value { font-size: 40px; line-height: 1.1; font-weight: 600; }
+.graceac-admin .graceac-score__max { font-size: 18px; color: #50575e; }
+.graceac-admin .graceac-table { max-inline-size: 920px; }
+.graceac-admin .graceac-table .num { text-align: end; }
+.graceac-admin .graceac-impact { font-weight: 600; }
+.graceac-admin .graceac-impact--critical { color: #8a2424; }
+.graceac-admin .graceac-impact--serious { color: #8a4b00; }
+.graceac-admin .graceac-steps li { margin-block-end: 6px; }
+.graceac-admin .graceac-status { display: inline-block; margin-inline-start: 8px; font-weight: 600; }
+.graceac-admin .graceac-trend { inline-size: 100%; max-inline-size: 600px; block-size: auto; display: block; }
+.graceac-admin .graceac-trend__axis { stroke: #8c8f94; stroke-width: 1; }
+.graceac-admin .graceac-trend__line { stroke: #2271b1; stroke-width: 2.5; }
+.graceac-admin .graceac-details { margin-block-start: 12px; }
+.graceac-admin .graceac-details summary { cursor: pointer; color: #2271b1; }
+.graceac-admin .graceac-info { border-inline-start: 4px solid #72aee6; }
+.graceac-admin .graceac-legend { margin: 0; font-size: 1.3em; }
+.graceac-admin .graceac-queue-form fieldset { margin: 0; padding: 0; border: 0; }
+.graceac-admin .graceac-queue-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.graceac-admin .graceac-progress { display: flex; align-items: center; gap: 8px; }
+.graceac-admin .graceac-progress progress { inline-size: min(480px, 100%); block-size: 16px; }
+.graceac-admin .graceac-errors li { margin-block-end: 4px; }
+.graceac-admin .graceac-partial li { margin-block-end: 4px; }
+.graceac-admin .graceac-list li { margin-block-end: 6px; }
+.graceac-admin .button-link.graceac-dismiss, .graceac-notice .button-link.graceac-dismiss { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+	.graceac-admin * { animation: none !important; transition: none !important; }
+}
+.graceac-admin .graceac-pager:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-block-start: 8px; }
+.graceac-row-note:not(:empty) { display: block; margin-block-start: 4px; font-size: 12px; }
+.graceac-row-scan[aria-disabled="true"] { opacity: 0.7; cursor: progress; }

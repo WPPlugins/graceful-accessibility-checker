@@ -1,0 +1,17 @@
+{
+  "name": "graceful-accessibility-checker-build",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "description": "Rebuilds build/ and assets/data/ of Graceful Accessibility Checker from src/.",
+  "scripts": {
+    "build": "node build.mjs .."
+  },
+  "dependencies": {
+    "axe-core": "4.14.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

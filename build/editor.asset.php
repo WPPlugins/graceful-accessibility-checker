@@ -1,0 +1,1 @@
+<?php defined( 'ABSPATH' ) || exit; return array( 'dependencies' => array( 'graceac-runner', 'wp-a11y', 'wp-api-fetch', 'wp-components', 'wp-data', 'wp-edit-post', 'wp-editor', 'wp-element', 'wp-i18n', 'wp-plugins' ), 'version' => '9c537261dcbf638338f6' );
